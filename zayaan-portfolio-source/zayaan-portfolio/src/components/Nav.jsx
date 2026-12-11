@@ -56,7 +56,7 @@ export default function Nav() {
           >
             ZM
           </span>
-          <span className="sr-only text-sm font-bold uppercase tracking-[0.06em] sm:not-sr-only [font-stretch:110%]">
+          <span className="sr-only text-sm font-bold whitespace-nowrap uppercase tracking-[0.06em] sm:not-sr-only [font-stretch:110%]">
             Zayaan Moosa
           </span>
           <span className="sr-only">, back to top</span>

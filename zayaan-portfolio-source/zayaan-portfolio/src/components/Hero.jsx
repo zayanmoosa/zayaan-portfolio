@@ -88,7 +88,7 @@ export default function Hero() {
             <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-paper">Available for opportunities</span>
           </div>
           <p className="flex flex-col gap-1 md:items-center lg:text-center" aria-hidden="true">
-            <span className="text-lg font-extrabold uppercase tracking-[0.02em] [font-stretch:118%] md:text-2xl">
+            <span className="text-lg font-extrabold whitespace-nowrap uppercase tracking-[0.02em] [font-stretch:118%] md:text-2xl lg:text-xl xl:text-2xl">
               {person.name}
             </span>
             <span className="text-xs font-bold uppercase tracking-[0.16em] text-volt md:text-sm">{person.title}</span>

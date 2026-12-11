@@ -5,7 +5,7 @@ import { projects, CV_FILE } from '../data/cv';
 import { Container, Reveal, SectionHeading } from './ui';
 
 function VolumeChart({ chart }) {
-  const max = Math.max(...chart.bars.map((b) => b.value));
+  const max = chart.max ?? Math.max(...chart.bars.map((b) => b.value));
   return (
     <figure className="w-full">
       <figcaption className="meta text-sm text-mute">{chart.caption}</figcaption>
@@ -15,7 +15,7 @@ function VolumeChart({ chart }) {
             <div className="flex items-baseline justify-between text-sm">
               <span className="font-semibold">{b.label}</span>
               <span className={`text-2xl font-black [font-stretch:110%] ${i === 0 ? 'text-volt' : 'text-paper'}`}>
-                {b.value.toLocaleString('en-IN')}
+                {chart.format ? chart.format(b.value) : b.value.toLocaleString('en-IN')}
               </span>
             </div>
             <div className="mt-2 h-3 w-full overflow-hidden rounded-full bg-ink">
@@ -31,7 +31,7 @@ function VolumeChart({ chart }) {
         ))}
       </div>
       <p className="mt-6 text-sm leading-relaxed text-mute">
-        June volume was less than half of the April peak.
+        {chart.note}
       </p>
     </figure>
   );
@@ -170,7 +170,7 @@ export default function Projects() {
   return (
     <section id="projects" className="py-24 md:py-36">
       <Container>
-        <SectionHeading index="03" title="Projects" aside="Two analysis projects, one from my internship and one from university." />
+        <SectionHeading index="03" title="Projects" aside="An internship analysis and two research projects." />
         <div className="space-y-8 md:space-y-12">
           {projects.map((p, i) => (
             <ProjectCard key={p.number} p={p} flip={i % 2 === 1} />

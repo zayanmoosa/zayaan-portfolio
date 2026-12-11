@@ -34,7 +34,7 @@ export const about = {
     'There I analysed export orders across international markets and buyer accounts, then turned what I found into clear reports, presentations and a KPI dashboard proposal. I have a keen interest in digital marketing and advertising operations.',
   ],
   stats: [
-    { value: '6', label: 'Verified certifications and job simulations' },
+    { value: '7', label: 'Verified certifications and programmes' },
     { value: '17', label: 'Research papers reviewed for a group project' },
     { value: '15', label: 'Page internship report, presented in a viva-voce' },
     { value: '7.07', label: 'CGPA out of 10, BBA Business Analytics' },
@@ -84,6 +84,7 @@ export const projects = [
     ],
     chart: {
       caption: 'Monthly export volume, cartons',
+      note: 'June volume was less than half of the April peak.',
       bars: [
         { label: 'April (peak)', value: 15357 },
         { label: 'June', value: 7467 },
@@ -92,6 +93,34 @@ export const projects = [
   },
   {
     number: '02',
+    title: 'Bridging the Industry–Academia Gap',
+    kind: 'Research project',
+    description:
+      'A survey-based study assessing corporate job readiness among management students: their confidence in professional skills, their biggest skill gaps, and how internships and live projects shape readiness.',
+    tools: ['Google Forms'],
+    scope: [
+      'Survey of 130 management students (BBA, B.Com, MBA and others)',
+      'Confidence in six professional skill areas',
+      'Major skill gaps and preferred employability initiatives',
+      'Readiness compared by internship and live-project experience',
+    ],
+    findings: [
+      'Communication was the most commonly identified skill gap, chosen by 42.3% of respondents.',
+      '81.5% rated internships and live projects as useful, and students with completed internships reported higher readiness (3.97 vs 3.34 out of 5).',
+    ],
+    chart: {
+      caption: 'Self-reported job readiness, mean score out of 5',
+      note: 'Students who had completed an internship felt more ready for corporate work.',
+      max: 5,
+      format: (v) => v.toFixed(2),
+      bars: [
+        { label: 'Completed an internship', value: 3.97 },
+        { label: 'No internship yet', value: 3.34 },
+      ],
+    },
+  },
+  {
+    number: '03',
     title: 'Sudden Price Surge in Gold and Silver',
     kind: 'Group research project',
     description:
@@ -168,6 +197,13 @@ export const education = [
 ];
 
 export const certifications = [
+  {
+    name: 'Employability Enhancement Programme',
+    detail: 'Infosys Springboard Livelihood Phase 2, conducted by Centum Foundation with Infosys Foundation. Scored 90%.',
+    issuer: 'Infosys Springboard',
+    type: 'Programme',
+    date: 'Nov 2026',
+  },
   {
     name: 'Marketing Explorer Job Simulation',
     detail: 'Creative strategy, performance analysis, digital marketing',
