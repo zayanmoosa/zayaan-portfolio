@@ -9,8 +9,8 @@ export default function About() {
         <div className="grid gap-14 md:grid-cols-12 md:gap-10">
           <Reveal className="md:col-span-7">
             <p className="max-w-[22ch] text-[clamp(1.75rem,3.6vw,3rem)] leading-[1.08] font-semibold tracking-[-0.02em] [font-stretch:105%]">
-              A business analytics student who starts with the numbers and finishes with{' '}
-              <span className="text-volt">a plan.</span>
+              {about.lead}{' '}
+              <span className="text-volt">{about.leadHighlight}</span>
             </p>
             <div className="mt-10 max-w-[60ch] space-y-5 text-base leading-relaxed text-mute md:text-lg">
               {about.body.map((para) => (
@@ -33,7 +33,6 @@ export default function About() {
                 </div>
               ))}
             </dl>
-            <p className="meta mt-4 text-sm text-mute">All figures from my CV.</p>
           </Reveal>
         </div>
       </Container>

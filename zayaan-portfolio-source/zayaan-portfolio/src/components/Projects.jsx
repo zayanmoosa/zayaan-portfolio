@@ -170,7 +170,7 @@ export default function Projects() {
   return (
     <section id="projects" className="py-24 md:py-36">
       <Container>
-        <SectionHeading index="03" title="Projects" aside="An internship analysis and two research projects." />
+        <SectionHeading index="03" title="Projects" aside="One deep-dive from my internship and two research projects from university." />
         <div className="space-y-8 md:space-y-12">
           {projects.map((p, i) => (
             <ProjectCard key={p.number} p={p} flip={i % 2 === 1} />

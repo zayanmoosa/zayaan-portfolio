@@ -14,7 +14,7 @@ export const person = {
   linkedinHref: 'https://www.linkedin.com/in/zayaan-moosa-ba910b359',
   languages: ['English', 'Malayalam'],
   intro:
-    'I study Business Analytics at SRM University and spent my internship at Malabar Natural Foods turning export order data into reports, KPI dashboards and market recommendations, using Excel and Google Sheets. Available to join immediately.',
+    'I’m building a career in digital marketing, bringing an analyst’s habit of checking the data to every campaign idea. Research, reporting and clear communication are where I add value.',
 };
 
 export const nav = [
@@ -28,16 +28,17 @@ export const nav = [
 ];
 
 export const about = {
-  lead: 'A business analytics student who starts with the numbers and finishes with a plan.',
+  lead: 'A marketer in the making who checks the numbers',
+  leadHighlight: 'before making the call.',
   body: [
-    'I am pursuing a BBA in Business Analytics at SRM University, Delhi-NCR. My hands-on experience comes from a marketing internship at Malabar Natural Foods Pvt Ltd, where I worked on client-facing marketing coordination, campaign support, market research and reporting.',
-    'There I analysed export orders across international markets and buyer accounts, then turned what I found into clear reports, presentations and a KPI dashboard proposal. I have a keen interest in digital marketing and advertising operations.',
+    'I’m Zayaan, a BBA Business Analytics student at SRM University, Delhi-NCR, from Malappuram, Kerala. I’m drawn to digital marketing because it’s where creativity meets measurement: every campaign is an idea you can test, track and improve.',
+    'I like starting with the audience and the evidence, then turning what I find into a plan a team can act on. Alongside my degree I’ve completed certifications in marketing strategy, dashboards and data analysis, and I keep building skills in search, social and campaign reporting.',
   ],
   stats: [
-    { value: '7', label: 'Verified certifications and programmes' },
-    { value: '17', label: 'Research papers reviewed for a group project' },
-    { value: '15', label: 'Page internship report, presented in a viva-voce' },
-    { value: '7.07', label: 'CGPA out of 10, BBA Business Analytics' },
+    { value: '7', label: 'Certifications and programmes completed' },
+    { value: '2', label: 'Research projects, one independent and one group' },
+    { value: '130', label: 'Students surveyed for my own research' },
+    { value: '7.07', label: 'CGPA out of 10 at SRM University' },
   ],
 };
 
@@ -55,12 +56,11 @@ export const experience = {
   ],
   anchor: { market: 'Australia', share: 47.7 },
   points: [
-    'Supported digital marketing campaigns, market research and promotional material for overseas trade inquiries, coordinating with the team to keep tasks on schedule.',
-    'Analysed 44,931 cartons of export orders across 6 international markets and 13 buyer accounts to report country and product performance.',
-    'Identified Australia as the anchor market (47.7% of volume) and flagged buyer-concentration risk in Canada, plus a buyer-labelling data-quality issue for verification.',
-    'Applied SWOT, Five Whys and fishbone root-cause analysis to explain low, inconsistent order volumes in the USA, New Zealand and Europe.',
-    'Recommended a digital marketing strategy (B2B marketplaces, retailer outreach, diaspora social media), a monthly KPI dashboard and a three-month sales forecast.',
-    'Authored a 15-page internship report and presented findings in an internal viva-voce.',
+    'Supported digital marketing campaigns, market research and promotional material for overseas trade inquiries.',
+    'Coordinated with the team on follow-ups and timelines to keep campaign tasks on schedule.',
+    'Turned export order records into country and product performance reports for the team.',
+    'Recommended a digital marketing strategy for weaker markets: B2B marketplaces, retailer outreach and diaspora social media.',
+    'Wrote a 15-page internship report and presented it in an internal viva-voce.',
   ],
 };
 
@@ -70,7 +70,7 @@ export const projects = [
     title: 'MNFS Export Order Analysis',
     kind: 'Internship project',
     description:
-      'Four months of country-wise export orders consolidated in Excel and analysed for market share, buyer concentration, product-wise sales and monthly trends.',
+      'A deep-dive into four months of export orders: which markets and buyers drive volume, which products sell, and why demand is uneven.',
     tools: ['Microsoft Excel'],
     scope: [
       'Country-wise market performance',
@@ -79,8 +79,9 @@ export const projects = [
       'Business recommendations and KPI framework',
     ],
     findings: [
-      'Order volume peaked in April at 15,357 cartons and fell to 7,467 by June, showing weak recurring demand outside Australia.',
-      'Built an action plan, a KPI framework and an illustrative recovery forecast to grow the weaker markets.',
+      'Volume peaked in April at 15,357 cartons and fell to 7,467 by June, showing weak recurring demand outside Australia.',
+      'Flagged buyer-concentration risk in Canada and a buyer-labelling data-quality issue for verification.',
+      'Used SWOT, Five Whys and fishbone analysis to explain low, inconsistent volumes in the USA, New Zealand and Europe, then built a KPI framework and a three-month recovery forecast.',
     ],
     chart: {
       caption: 'Monthly export volume, cartons',

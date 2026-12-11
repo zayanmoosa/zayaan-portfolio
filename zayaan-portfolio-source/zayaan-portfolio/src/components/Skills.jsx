@@ -5,7 +5,7 @@ export default function Skills() {
   return (
     <section id="skills" className="bg-ink-2 py-24 md:py-36">
       <Container>
-        <SectionHeading index="04" title="Skills" aside="Only the skills listed on my CV." />
+        <SectionHeading index="04" title="Skills" aside="Grouped by the work I use them for." />
         <div className="grid overflow-hidden rounded-3xl border border-line md:grid-cols-3">
           {skills.map((g, i) => (
             <Reveal

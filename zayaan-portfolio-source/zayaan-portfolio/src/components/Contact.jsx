@@ -24,8 +24,7 @@ export default function Contact() {
         <div className="mt-14 grid gap-12 md:mt-20 lg:grid-cols-12">
           <Reveal className="min-w-0 lg:col-span-5">
             <p className="max-w-[40ch] text-lg leading-relaxed text-mute">
-              I have a keen interest in digital marketing, advertising operations and business analytics, and I’m available
-              to join immediately. Email is the quickest way to reach me.
+              I’m looking for digital marketing roles and internships where I can work on real campaigns from day one. I can start immediately, and email is the quickest way to reach me.
             </p>
             <Button href={mailto} icon={ArrowUpRight} className="mt-8 px-9 py-5 text-base">
               Let’s connect
