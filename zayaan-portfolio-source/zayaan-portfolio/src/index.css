@@ -1,0 +1,104 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #0b0b0b;
+  --color-ink-2: #141414;
+  --color-card: #1b1b1b;
+  --color-volt: #ffd400;
+  --color-paper: #ffffff;
+  --color-mute: #a3a3a3;
+  --color-line: #303030;
+
+  --font-sans: 'Archivo Variable', 'Archivo', ui-sans-serif, system-ui, sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background: var(--color-ink);
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    background: var(--color-ink);
+    color: var(--color-paper);
+    font-family: var(--font-sans);
+    font-stretch: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-volt);
+    color: var(--color-ink);
+  }
+  section[id] {
+    scroll-margin-top: 4.5rem;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-volt);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  /* Oversized expanded display type: the one loud voice on the page. */
+  .display {
+    font-stretch: 100%;
+    font-weight: 850;
+    letter-spacing: -0.035em;
+    line-height: 0.9;
+    text-transform: uppercase;
+  }
+  /* Condensed small type for meta information (dates, issuers, counts). */
+  @media (min-width: 640px) {
+    .display {
+      font-stretch: 118%;
+    }
+  }
+  .meta {
+    font-stretch: 80%;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+  .outline-num {
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--color-volt);
+  }
+}
+
+@layer components {
+  .hero-type {
+    font-size: clamp(2rem, 9.5vw, 10.5rem);
+    font-stretch: 100%;
+    font-weight: 850;
+    letter-spacing: -0.04em;
+    line-height: 0.88;
+    text-transform: uppercase;
+  }
+  @media (min-width: 640px) {
+    .hero-type {
+      font-stretch: 112%;
+      font-size: clamp(3rem, 7.6vw, 7.5rem);
+    }
+  }
+  @media (min-width: 1024px) {
+    .hero-type {
+      font-stretch: 100%;
+      font-size: clamp(2.4rem, 3.7vw, 3.2rem);
+      line-height: 0.92;
+    }
+  }
+}
+
+@keyframes scrollcue {
+  0% { transform: translateY(-100%); }
+  60%, 100% { transform: translateY(300%); }
+}
