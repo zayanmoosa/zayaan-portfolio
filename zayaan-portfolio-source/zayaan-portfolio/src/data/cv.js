@@ -197,6 +197,14 @@ export const education = [
   },
 ];
 
+// Certificate files live in public/certificates/. `file` is the original (downloaded and opened),
+// `preview` is shown in the on-page viewer and `thumb` on the card. Leave `file` out if you have no copy.
+const certFiles = (slug, ext = 'pdf') => ({
+  file: `./certificates/${slug}.${ext}`,
+  preview: `./certificates/${slug}-preview.webp`,
+  thumb: `./certificates/${slug}-thumb.webp`,
+});
+
 export const certifications = [
   {
     name: 'Employability Enhancement Programme',
@@ -204,31 +212,44 @@ export const certifications = [
     issuer: 'Infosys Springboard',
     type: 'Programme',
     date: 'Nov 2026',
+    ...certFiles('infosys-employability-enhancement', 'jpg'),
+    downloadName: 'Zayaan_Moosa_Infosys_Employability_Enhancement.jpg',
   },
   {
     name: 'Marketing Explorer Job Simulation',
-    detail: 'Creative strategy, performance analysis, digital marketing',
+    detail: 'Creative strategy, performance analysis, customer and product marketing, digital marketing',
     issuer: 'Forage',
     type: 'Job simulation',
     date: 'Feb 2026',
+    ...certFiles('forage-marketing-explorer'),
+    downloadName: 'Zayaan_Moosa_Marketing_Explorer_Forage.pdf',
+  },
+  {
+    name: 'Commercial Project Manager Job Simulation',
+    detail: 'Siemens: project planning, KPI analysis, estimate at completion (EAC) and stakeholder communication',
+    issuer: 'Forage',
+    type: 'Job simulation',
+    date: 'Mar 2026',
+    ...certFiles('forage-commercial-project-manager'),
+    downloadName: 'Zayaan_Moosa_Commercial_Project_Manager_Forage.pdf',
   },
   {
     name: 'Create Charts and Dashboards using Google Sheets',
     issuer: 'Coursera',
     type: 'Course',
     date: 'Mar 2026',
+    ...certFiles('coursera-google-sheets-dashboards'),
+    downloadName: 'Zayaan_Moosa_Google_Sheets_Dashboards_Coursera.pdf',
+    verify: 'https://coursera.org/verify/A6XQJ5JYDLR8',
   },
   {
     name: 'Introduction to Data Analysis using Microsoft Excel',
     issuer: 'Coursera',
     type: 'Course',
     date: 'Mar 2026',
-  },
-  {
-    name: 'Commercial Project Manager Job Simulation',
-    issuer: 'Forage',
-    type: 'Job simulation',
-    date: 'Mar 2026',
+    ...certFiles('coursera-excel-data-analysis'),
+    downloadName: 'Zayaan_Moosa_Excel_Data_Analysis_Coursera.pdf',
+    verify: 'https://coursera.org/verify/7SGOXO803R86',
   },
   {
     name: 'Branding & Design Job Simulation',

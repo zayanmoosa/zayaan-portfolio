@@ -1,5 +1,5 @@
-import { Award, BadgeCheck } from 'lucide-react';
-import { education, certifications } from '../data/cv';
+import { education } from '../data/cv';
+import Certificates from './Certificates';
 import { Container, Reveal, SectionHeading } from './ui';
 
 export default function Education() {
@@ -46,32 +46,7 @@ export default function Education() {
             <p className="max-w-sm text-mute md:text-right">Seven certifications, programmes and job simulations, completed February – November 2026.</p>
           </Reveal>
 
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {certifications.map((c, i) => {
-              const Icon = c.type === 'Course' ? BadgeCheck : Award;
-              return (
-                <Reveal
-                  as="li"
-                  key={c.name}
-                  delay={(i % 3) * 0.06}
-                  className="group flex min-h-52 flex-col justify-between rounded-2xl border border-line bg-card p-6 transition-colors duration-300 hover:border-volt/60"
-                >
-                  <div className="flex items-center justify-between">
-                    <span className="inline-flex items-center gap-2 text-sm font-semibold">
-                      <Icon className="h-4 w-4 text-volt" aria-hidden="true" />
-                      {c.issuer}
-                    </span>
-                    <span className="meta text-sm text-mute">{c.type}</span>
-                  </div>
-                  <div className="mt-6">
-                    <h3 className="text-lg font-bold leading-snug">{c.name}</h3>
-                    {c.detail && <p className="mt-1.5 text-sm text-mute">{c.detail}</p>}
-                  </div>
-                  <p className="meta mt-6 border-t border-line pt-4 text-sm text-volt">Completed {c.date}</p>
-                </Reveal>
-              );
-            })}
-          </ul>
+          <Certificates />
         </div>
       </Container>
     </section>
