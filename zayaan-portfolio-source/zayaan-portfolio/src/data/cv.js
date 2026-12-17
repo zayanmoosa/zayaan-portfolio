@@ -55,12 +55,32 @@ export const experience = {
     { value: '13', label: 'Buyer accounts' },
   ],
   anchor: { market: 'Australia', share: 47.7 },
+  certificate: {
+    name: 'Internship Completion Certificate',
+    issuer: 'Malabar Natural Foods Pvt Ltd',
+    date: 'Aug 2026',
+    file: './certificates/mnfs-internship-certificate.jpg',
+    preview: './certificates/mnfs-internship-certificate-preview.webp',
+    thumb: './certificates/mnfs-internship-certificate-thumb.webp',
+    downloadName: 'Zayaan_Moosa_MNFS_Internship_Certificate.jpg',
+  },
+  // From the industry supervisor's signed evaluation (16 criteria, rated by the Managing Director)
+  evaluation: {
+    total: 16,
+    bands: [
+      { key: 'Outstanding', count: 4 },
+      { key: 'Exceeded expectations', count: 6 },
+      { key: 'Met expectations', count: 6 },
+    ],
+    outstanding: ['Professional conduct', 'Oral communication', 'Written communication', 'Enthusiasm for the work'],
+    exceeded: ['Quality of work', 'Reliability', 'Decision-making', 'Teamwork', 'Performing assignments', 'Asking for guidance'],
+  },
   points: [
     'Supported digital marketing campaigns, market research and promotional material for overseas trade inquiries.',
     'Coordinated with the team on follow-ups and timelines to keep campaign tasks on schedule.',
     'Turned export order records into country and product performance reports for the team.',
     'Recommended a digital marketing strategy for weaker markets: B2B marketplaces, retailer outreach and diaspora social media.',
-    'Wrote a 15-page internship report and presented it in an internal viva-voce.',
+    'Wrote my SRM Summer Internship Project report on export performance and digital marketing strategy, and presented it in a viva-voce.',
   ],
 };
 
@@ -83,6 +103,20 @@ export const projects = [
       'Flagged buyer-concentration risk in Canada and a buyer-labelling data-quality issue for verification.',
       'Used SWOT, Five Whys and fishbone analysis to explain low, inconsistent volumes in the USA, New Zealand and Europe, then built a KPI framework and a three-month recovery forecast.',
     ],
+    report: {
+      title: 'Analysis of Export Order Performance and Digital Marketing Strategies: A Study at Malabar Natural Foods Pvt Ltd',
+      context: 'Summer Internship Project report, BBA Business Analytics, SRM University Delhi-NCR',
+      chapters: [
+        'Industry and company profile',
+        'Review of literature',
+        'Research methodology',
+        'Data analysis and interpretation',
+        'Findings',
+        'Conclusion and limitations',
+        'Suggestions and digital marketing plan',
+      ],
+      note: 'The full report contains the company’s confidential buyer data, so I share it on request.',
+    },
     chart: {
       caption: 'Monthly export volume, cartons',
       note: 'June volume was less than half of the April peak.',
@@ -253,14 +287,20 @@ export const certifications = [
   },
   {
     name: 'Branding & Design Job Simulation',
+    detail: 'Brand and authenticity, product design and craft, digital marketing, community building',
     issuer: 'Forage',
     type: 'Job simulation',
     date: 'Mar 2026',
+    ...certFiles('forage-branding-design'),
+    downloadName: 'Zayaan_Moosa_Branding_Design_Forage.pdf',
   },
   {
     name: 'Merchandising Job Simulation',
+    detail: 'On-order log, line sheet, full-price sell-through, competitor analysis',
     issuer: 'Forage',
     type: 'Job simulation',
     date: 'Mar 2026',
+    ...certFiles('forage-merchandising'),
+    downloadName: 'Zayaan_Moosa_Merchandising_Forage.pdf',
   },
 ];

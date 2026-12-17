@@ -7,7 +7,7 @@ import { Reveal } from './ui';
 const ease = [0.16, 1, 0.3, 1];
 
 /** Full-screen viewer for one certificate. Esc, the close button or a click outside closes it. */
-function Viewer({ cert, onClose }) {
+export function Viewer({ cert, onClose }) {
   const closeRef = useRef(null);
 
   useEffect(() => {

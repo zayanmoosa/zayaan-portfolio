@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowUpRight, Download, Minus } from 'lucide-react';
-import { projects, CV_FILE } from '../data/cv';
+import { ArrowUpRight, Download, FileText, Mail, Minus } from 'lucide-react';
+import { projects, person, CV_FILE } from '../data/cv';
 import { Container, Reveal, SectionHeading } from './ui';
 
 function VolumeChart({ chart }) {
@@ -138,13 +138,42 @@ function ProjectCard({ p, flip }) {
                       </li>
                     ))}
                   </ul>
-                  <a
-                    href={CV_FILE}
-                    download="Zayaan_Moosa_KT_CV.pdf"
-                    className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-volt underline-offset-4 hover:underline"
-                  >
-                    <Download className="h-4 w-4" aria-hidden="true" /> Download my CV for the full summary
-                  </a>
+                  {p.report ? (
+                    <div className="mt-8 rounded-2xl border border-line bg-ink-2 p-5 sm:p-6">
+                      <div className="flex items-start gap-3">
+                        <FileText className="mt-0.5 h-5 w-5 shrink-0 text-volt" aria-hidden="true" />
+                        <div>
+                          <h4 className="font-bold leading-snug">{p.report.title}</h4>
+                          <p className="mt-1 text-sm text-mute">{p.report.context}</p>
+                        </div>
+                      </div>
+                      <ol className="mt-5 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
+                        {p.report.chapters.map((ch, i) => (
+                          <li key={ch} className="flex gap-3">
+                            <span className="meta w-5 shrink-0 text-volt">{i + 1}</span>
+                            <span>{ch}</span>
+                          </li>
+                        ))}
+                      </ol>
+                      <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-5">
+                        <a
+                          href={`mailto:${person.email}?subject=${encodeURIComponent('Request: MNFS internship report')}`}
+                          className="inline-flex items-center gap-2 rounded-full border border-volt px-4 py-2 text-sm font-bold text-volt transition-colors hover:bg-volt hover:text-ink"
+                        >
+                          <Mail className="h-4 w-4" aria-hidden="true" /> Request the full report
+                        </a>
+                        <p className="max-w-[44ch] text-xs leading-relaxed text-mute">{p.report.note}</p>
+                      </div>
+                    </div>
+                  ) : (
+                    <a
+                      href={CV_FILE}
+                      download="Zayaan_Moosa_KT_CV.pdf"
+                      className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-volt underline-offset-4 hover:underline"
+                    >
+                      <Download className="h-4 w-4" aria-hidden="true" /> Download my CV for the full summary
+                    </a>
+                  )}
                 </div>
               </motion.div>
             )}
