@@ -106,7 +106,7 @@ export function Viewer({ cert, onClose }) {
 }
 
 function CertCard({ c, i, onView }) {
-  const Icon = c.type === 'Course' ? BadgeCheck : Award;
+  const Icon = c.type === 'Course' || c.type === 'Project' ? BadgeCheck : Award;
   const hasFile = Boolean(c.file);
   return (
     <Reveal

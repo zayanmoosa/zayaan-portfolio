@@ -43,7 +43,7 @@ export default function Education() {
               <span className="meta mt-2 text-sm text-volt">05.1</span>
               <h2 className="display text-[clamp(1.6rem,6vw,4.5rem)]">Certifications</h2>
             </div>
-            <p className="max-w-sm text-mute md:text-right">Seven certifications, programmes and job simulations, completed February – November 2026.</p>
+            <p className="max-w-sm text-mute md:text-right">Eleven certifications, programmes, guided projects and job simulations, completed February – December 2026.</p>
           </Reveal>
 
           <Certificates />

@@ -32,10 +32,10 @@ export const about = {
   leadHighlight: 'before making the call.',
   body: [
     'I’m Zayaan, a BBA Business Analytics student at SRM University, Delhi-NCR, from Malappuram, Kerala. I’m drawn to digital marketing because it’s where creativity meets measurement: every campaign is an idea you can test, track and improve.',
-    'I like starting with the audience and the evidence, then turning what I find into a plan a team can act on. Alongside my degree I’ve completed certifications in marketing strategy, dashboards and data analysis, and I keep building skills in search, social and campaign reporting.',
+    'I like starting with the audience and the evidence, then turning what I find into a plan a team can act on. Alongside my degree I’ve earned certifications in SEO, Google Ads, Canva design, marketing strategy and data analysis, and I keep building skills in search, social and campaign reporting.',
   ],
   stats: [
-    { value: '7', label: 'Certifications and programmes completed' },
+    { value: '11', label: 'Certifications, programmes and projects completed' },
     { value: '2', label: 'Research projects, one independent and one group' },
     { value: '130', label: 'Students surveyed for my own research' },
     { value: '7.07', label: 'CGPA out of 10 at SRM University' },
@@ -186,6 +186,7 @@ export const skills = [
       'Campaign Monitoring & Reporting',
       'Digital Marketing',
       'SEM',
+      'SEO',
       'Market Research',
       'Follow-ups & Coordination',
     ],
@@ -195,6 +196,8 @@ export const skills = [
     items: [
       'Microsoft Excel',
       'Google Sheets',
+      'Google Ads',
+      'Canva',
       'MS Word',
       'PowerPoint',
       'Data Analysis',
@@ -240,6 +243,45 @@ const certFiles = (slug, ext = 'pdf') => ({
 });
 
 export const certifications = [
+  {
+    name: 'SEO Essentials with Semrush',
+    detail: 'Keyword research, technical SEO, content optimisation, backlinks and AI search visibility. Valid to Dec 2027.',
+    issuer: 'Semrush Academy',
+    type: 'Certification',
+    date: 'Dec 2026',
+    ...certFiles('semrush-seo-essentials'),
+    downloadName: 'Zayaan_Moosa_SEO_Essentials_Semrush.pdf',
+  },
+  {
+    name: 'Google Ads for Beginners',
+    detail: 'Guided project: setting up and running a Google Ads search campaign',
+    issuer: 'Coursera',
+    type: 'Project',
+    date: 'Dec 2026',
+    ...certFiles('coursera-google-ads-beginners'),
+    downloadName: 'Zayaan_Moosa_Google_Ads_for_Beginners_Coursera.pdf',
+    verify: 'https://coursera.org/verify/N7T6UG4RL8RE',
+  },
+  {
+    name: 'Search Engine Optimization (SEO) with Squarespace',
+    detail: 'Guided project: on-page SEO for a website',
+    issuer: 'Coursera',
+    type: 'Project',
+    date: 'Dec 2026',
+    ...certFiles('coursera-seo-squarespace'),
+    downloadName: 'Zayaan_Moosa_SEO_with_Squarespace_Coursera.pdf',
+    verify: 'https://coursera.org/verify/1KCY41J7VPSH',
+  },
+  {
+    name: 'Create and Design Digital Products using Canva',
+    detail: 'Guided project: designing digital products in Canva',
+    issuer: 'Coursera',
+    type: 'Project',
+    date: 'Dec 2026',
+    ...certFiles('coursera-canva-digital-products'),
+    downloadName: 'Zayaan_Moosa_Canva_Digital_Products_Coursera.pdf',
+    verify: 'https://coursera.org/verify/I7VHJCT87PZC',
+  },
   {
     name: 'Employability Enhancement Programme',
     detail: 'Infosys Springboard Livelihood Phase 2, conducted by Centum Foundation with Infosys Foundation. Scored 90%.',
